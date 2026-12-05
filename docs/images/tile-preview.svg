@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-labelledby="t d">
+  <title id="t">Wear OS activity tile preview</title>
+  <desc id="d">A round black watch screen with three centered blocks. STEPS in blue above 7 842, MOVE in green above 38, CALORIES in red above 312. Numbers are white and bold. Sample data.</desc>
+  <circle cx="240" cy="240" r="240" fill="#000000"/>
+  <g font-family="Roboto, 'Helvetica Neue', Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="240" y="91" font-size="28" fill="#2EAAFF">STEPS</text>
+    <text x="240" y="159" font-size="72" fill="#FFFFFF">7 842</text>
+    <text x="240" y="216" font-size="28" fill="#4CD964">MOVE</text>
+    <text x="240" y="284" font-size="72" fill="#FFFFFF">38</text>
+    <text x="240" y="341" font-size="28" fill="#FF5262">CALORIES</text>
+    <text x="240" y="409" font-size="72" fill="#FFFFFF">312</text>
+  </g>
+</svg>

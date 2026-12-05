@@ -6,6 +6,11 @@ black screen. Above each number is a small bold label in its own color: `STEG` (
 `RÖRELSE` (green) and `KALORIER` (red). The labels are in Swedish; change them in
 `StegTileService.java` if you want another language.
 
+<img src="docs/images/tile-preview.svg" width="320" alt="Preview of the tile: a round black screen with STEPS 7 842 in blue and white, MOVE 38 in green and white, CALORIES 312 in red and white">
+
+*Preview with sample data and English labels. It shows the layout of the tile, not a photo or
+screenshot of a real watch. The app itself currently uses the Swedish labels.*
+
 Built for a Samsung Galaxy Watch (SM-L705F, Wear OS 6) with `androidx.wear.tiles`, ProtoLayout
 and Health Services.
 
